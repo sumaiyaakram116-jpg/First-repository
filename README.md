@@ -1,3 +1,3 @@
 # First-repository
-This is my first repositry <br> Writing in next line
+This is my first repositry <br> Writing in new line
 
